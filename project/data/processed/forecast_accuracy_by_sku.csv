@@ -1,0 +1,151 @@
+sku,model,WAPE,bias,MAE_units,n,product_name,category
+APP-2001,Naive: last day x 7,0.4748,0.3316,122.529,482,Performance Tee,Apparel
+APP-2001,Naive: last week,0.1721,-0.0155,44.417,482,Performance Tee,Apparel
+APP-2001,"Moving average, 28 days",0.1704,-0.0099,43.9767,482,Performance Tee,Apparel
+APP-2001,"Clean baseline, 56 days",0.1822,-0.0411,47.0175,482,Performance Tee,Apparel
+APP-2001,Clean baseline x season,0.1129,-0.0137,29.1266,482,Performance Tee,Apparel
+APP-2002,Naive: last day x 7,0.467,0.3259,94.4703,438,Training Shorts,Apparel
+APP-2002,Naive: last week,0.196,-0.0522,39.6461,438,Training Shorts,Apparel
+APP-2002,"Moving average, 28 days",0.1719,-0.0386,34.7734,438,Training Shorts,Apparel
+APP-2002,"Clean baseline, 56 days",0.1885,-0.0384,38.123,438,Training Shorts,Apparel
+APP-2002,Clean baseline x season,0.1233,-0.017,24.9336,438,Training Shorts,Apparel
+APP-2003,Naive: last day x 7,0.4773,0.2725,61.2688,413,Fleece Hoodie,Apparel
+APP-2003,Naive: last week,0.2083,-0.0513,26.7361,413,Fleece Hoodie,Apparel
+APP-2003,"Moving average, 28 days",0.1809,-0.0453,23.2203,413,Fleece Hoodie,Apparel
+APP-2003,"Clean baseline, 56 days",0.188,-0.0323,24.1379,413,Fleece Hoodie,Apparel
+APP-2003,Clean baseline x season,0.1312,-0.0145,16.8385,413,Fleece Hoodie,Apparel
+APP-2004,Naive: last day x 7,0.4881,0.3466,54.6327,490,Compression Tights,Apparel
+APP-2004,Naive: last week,0.1897,-0.0148,21.2306,490,Compression Tights,Apparel
+APP-2004,"Moving average, 28 days",0.1724,-0.0129,19.301,490,Compression Tights,Apparel
+APP-2004,"Clean baseline, 56 days",0.1929,-0.0514,21.5895,490,Compression Tights,Apparel
+APP-2004,Clean baseline x season,0.1257,-0.0238,14.0706,490,Compression Tights,Apparel
+APP-2005,Naive: last day x 7,0.4539,0.3245,143.6717,463,Athletic Socks 6-Pack,Apparel
+APP-2005,Naive: last week,0.1881,-0.039,59.5443,463,Athletic Socks 6-Pack,Apparel
+APP-2005,"Moving average, 28 days",0.1697,-0.0244,53.7138,463,Athletic Socks 6-Pack,Apparel
+APP-2005,"Clean baseline, 56 days",0.1806,-0.0396,57.181,463,Athletic Socks 6-Pack,Apparel
+APP-2005,Clean baseline x season,0.12,-0.0133,37.9954,463,Athletic Socks 6-Pack,Apparel
+FIT-4001,Naive: last day x 7,0.4697,0.3102,52.2,450,Yoga Mat,Fitness
+FIT-4001,Naive: last week,0.201,-0.0354,22.3356,450,Yoga Mat,Fitness
+FIT-4001,"Moving average, 28 days",0.1609,-0.0248,17.8833,450,Yoga Mat,Fitness
+FIT-4001,"Clean baseline, 56 days",0.1752,-0.0231,19.4658,450,Yoga Mat,Fitness
+FIT-4001,Clean baseline x season,0.1298,-0.0142,14.4293,450,Yoga Mat,Fitness
+FIT-4002,Naive: last day x 7,0.6342,0.2981,17.9093,397,Adjustable Dumbbell Pair,Fitness
+FIT-4002,Naive: last week,0.2873,-0.0754,8.1134,397,Adjustable Dumbbell Pair,Fitness
+FIT-4002,"Moving average, 28 days",0.2256,-0.0586,6.3709,397,Adjustable Dumbbell Pair,Fitness
+FIT-4002,"Clean baseline, 56 days",0.2226,-0.0098,6.2852,397,Adjustable Dumbbell Pair,Fitness
+FIT-4002,Clean baseline x season,0.1938,-0.0,5.4736,397,Adjustable Dumbbell Pair,Fitness
+FIT-4003,Naive: last day x 7,0.4789,0.3023,57.418,445,Resistance Band Set,Fitness
+FIT-4003,Naive: last week,0.2227,-0.044,26.7056,445,Resistance Band Set,Fitness
+FIT-4003,"Moving average, 28 days",0.1741,-0.0305,20.8792,445,Resistance Band Set,Fitness
+FIT-4003,"Clean baseline, 56 days",0.1833,-0.0362,21.9784,445,Resistance Band Set,Fitness
+FIT-4003,Clean baseline x season,0.1416,-0.023,16.9785,445,Resistance Band Set,Fitness
+FIT-4004,Naive: last day x 7,0.6105,0.3444,21.9976,413,Kettlebell 35 lb,Fitness
+FIT-4004,Naive: last week,0.2767,-0.0655,9.9709,413,Kettlebell 35 lb,Fitness
+FIT-4004,"Moving average, 28 days",0.2251,-0.0531,8.1102,413,Kettlebell 35 lb,Fitness
+FIT-4004,"Clean baseline, 56 days",0.2342,-0.0372,8.4379,413,Kettlebell 35 lb,Fitness
+FIT-4004,Clean baseline x season,0.1813,-0.0056,6.5336,413,Kettlebell 35 lb,Fitness
+FIT-4005,Naive: last day x 7,0.498,0.3275,35.4573,457,Foam Roller,Fitness
+FIT-4005,Naive: last week,0.2015,-0.036,14.3479,457,Foam Roller,Fitness
+FIT-4005,"Moving average, 28 days",0.1722,-0.0289,12.2566,457,Foam Roller,Fitness
+FIT-4005,"Clean baseline, 56 days",0.1863,-0.021,13.2644,457,Foam Roller,Fitness
+FIT-4005,Clean baseline x season,0.1427,-0.0124,10.1615,457,Foam Roller,Fitness
+FTW-1001,Naive: last day x 7,0.4508,0.2873,116.7226,447,Road Running Shoe,Footwear
+FTW-1001,Naive: last week,0.1934,-0.0243,50.0761,447,Road Running Shoe,Footwear
+FTW-1001,"Moving average, 28 days",0.1778,-0.0209,46.0414,447,Road Running Shoe,Footwear
+FTW-1001,"Clean baseline, 56 days",0.1867,-0.0446,48.3507,447,Road Running Shoe,Footwear
+FTW-1001,Clean baseline x season,0.1242,-0.0217,32.1482,447,Road Running Shoe,Footwear
+FTW-1002,Naive: last day x 7,0.4831,0.1919,46.7153,404,Trail Running Shoe,Footwear
+FTW-1002,Naive: last week,0.2083,-0.0536,20.146,404,Trail Running Shoe,Footwear
+FTW-1002,"Moving average, 28 days",0.1766,-0.0351,17.0767,404,Trail Running Shoe,Footwear
+FTW-1002,"Clean baseline, 56 days",0.1853,-0.0191,17.9155,404,Trail Running Shoe,Footwear
+FTW-1002,Clean baseline x season,0.1351,-0.0093,13.0615,404,Trail Running Shoe,Footwear
+FTW-1003,Naive: last day x 7,0.4967,0.3311,66.1502,406,Basketball Shoe,Footwear
+FTW-1003,Naive: last week,0.2143,-0.0688,28.5419,406,Basketball Shoe,Footwear
+FTW-1003,"Moving average, 28 days",0.1742,-0.0564,23.2038,406,Basketball Shoe,Footwear
+FTW-1003,"Clean baseline, 56 days",0.1733,-0.0362,23.0817,406,Basketball Shoe,Footwear
+FTW-1003,Clean baseline x season,0.121,-0.0127,16.1218,406,Basketball Shoe,Footwear
+FTW-1004,Naive: last day x 7,0.4519,0.2667,83.2145,387,Training Shoe,Footwear
+FTW-1004,Naive: last week,0.1939,-0.0575,35.7028,387,Training Shoe,Footwear
+FTW-1004,"Moving average, 28 days",0.1678,-0.0519,30.9076,387,Training Shoe,Footwear
+FTW-1004,"Clean baseline, 56 days",0.1639,-0.0339,30.1765,387,Training Shoe,Footwear
+FTW-1004,Clean baseline x season,0.1065,-0.0209,19.6159,387,Training Shoe,Footwear
+FTW-1005,Naive: last day x 7,0.5021,0.294,45.3168,423,Soccer Cleat,Footwear
+FTW-1005,Naive: last week,0.2301,-0.0623,20.7612,423,Soccer Cleat,Footwear
+FTW-1005,"Moving average, 28 days",0.1944,-0.0398,17.5455,423,Soccer Cleat,Footwear
+FTW-1005,"Clean baseline, 56 days",0.1947,-0.0295,17.5684,423,Soccer Cleat,Footwear
+FTW-1005,Clean baseline x season,0.1372,-0.0078,12.3773,423,Soccer Cleat,Footwear
+FTW-1006,Naive: last day x 7,0.5042,0.2858,85.3531,405,Kids Running Shoe,Footwear
+FTW-1006,Naive: last week,0.1912,-0.053,32.3605,405,Kids Running Shoe,Footwear
+FTW-1006,"Moving average, 28 days",0.1688,-0.0338,28.5691,405,Kids Running Shoe,Footwear
+FTW-1006,"Clean baseline, 56 days",0.1646,-0.0331,27.8631,405,Kids Running Shoe,Footwear
+FTW-1006,Clean baseline x season,0.1218,-0.0205,20.6168,405,Kids Running Shoe,Footwear
+OUT-5001,Naive: last day x 7,0.6384,0.1996,16.7866,389,2-Person Tent,Outdoor
+OUT-5001,Naive: last week,0.276,-0.0988,7.2571,389,2-Person Tent,Outdoor
+OUT-5001,"Moving average, 28 days",0.2469,-0.0966,6.4923,389,2-Person Tent,Outdoor
+OUT-5001,"Clean baseline, 56 days",0.2572,-0.0099,6.7638,389,2-Person Tent,Outdoor
+OUT-5001,Clean baseline x season,0.1915,-0.0124,5.0344,389,2-Person Tent,Outdoor
+OUT-5002,Naive: last day x 7,0.6112,0.2499,23.5335,433,Sleeping Bag 20F,Outdoor
+OUT-5002,Naive: last week,0.2872,-0.0617,11.06,433,Sleeping Bag 20F,Outdoor
+OUT-5002,"Moving average, 28 days",0.2501,-0.064,9.6322,433,Sleeping Bag 20F,Outdoor
+OUT-5002,"Clean baseline, 56 days",0.2536,-0.0201,9.767,433,Sleeping Bag 20F,Outdoor
+OUT-5002,Clean baseline x season,0.1805,-0.0144,6.9513,433,Sleeping Bag 20F,Outdoor
+OUT-5003,Naive: last day x 7,0.4567,0.3165,85.9723,470,Insulated Bottle 32 oz,Outdoor
+OUT-5003,Naive: last week,0.1911,-0.0415,35.983,470,Insulated Bottle 32 oz,Outdoor
+OUT-5003,"Moving average, 28 days",0.1819,-0.0215,34.25,470,Insulated Bottle 32 oz,Outdoor
+OUT-5003,"Clean baseline, 56 days",0.2102,-0.0161,39.5736,470,Insulated Bottle 32 oz,Outdoor
+OUT-5003,Clean baseline x season,0.1183,-0.0093,22.2728,470,Insulated Bottle 32 oz,Outdoor
+OUT-5004,Naive: last day x 7,0.5583,0.2889,38.8138,435,Day Pack 25 L,Outdoor
+OUT-5004,Naive: last week,0.2471,-0.0825,17.177,435,Day Pack 25 L,Outdoor
+OUT-5004,"Moving average, 28 days",0.2118,-0.0538,14.7259,435,Day Pack 25 L,Outdoor
+OUT-5004,"Clean baseline, 56 days",0.2258,-0.0148,15.695,435,Day Pack 25 L,Outdoor
+OUT-5004,Clean baseline x season,0.1525,-0.0162,10.6041,435,Day Pack 25 L,Outdoor
+OUT-5005,Naive: last day x 7,0.6253,0.3255,21.7542,415,Trekking Poles,Outdoor
+OUT-5005,Naive: last week,0.2831,-0.0807,9.8482,415,Trekking Poles,Outdoor
+OUT-5005,"Moving average, 28 days",0.2334,-0.0599,8.1205,415,Trekking Poles,Outdoor
+OUT-5005,"Clean baseline, 56 days",0.2525,-0.0056,8.783,415,Trekking Poles,Outdoor
+OUT-5005,Clean baseline x season,0.1925,-0.0016,6.6981,415,Trekking Poles,Outdoor
+TEM-3001,Naive: last day x 7,0.4889,0.2928,48.9734,414,Composite Basketball,Team Sports
+TEM-3001,Naive: last week,0.2283,-0.0618,22.872,414,Composite Basketball,Team Sports
+TEM-3001,"Moving average, 28 days",0.1906,-0.0511,19.0966,414,Composite Basketball,Team Sports
+TEM-3001,"Clean baseline, 56 days",0.1951,-0.0159,19.5479,414,Composite Basketball,Team Sports
+TEM-3001,Clean baseline x season,0.135,-0.0065,13.5243,414,Composite Basketball,Team Sports
+TEM-3002,Naive: last day x 7,0.4928,0.2956,46.66,447,"Football, Official Size",Team Sports
+TEM-3002,Naive: last week,0.2343,-0.0401,22.1834,447,"Football, Official Size",Team Sports
+TEM-3002,"Moving average, 28 days",0.196,-0.0321,18.5559,447,"Football, Official Size",Team Sports
+TEM-3002,"Clean baseline, 56 days",0.2197,-0.0302,20.8013,447,"Football, Official Size",Team Sports
+TEM-3002,Clean baseline x season,0.1469,-0.0106,13.9121,447,"Football, Official Size",Team Sports
+TEM-3003,Naive: last day x 7,0.5102,0.3647,54.7101,414,Soccer Ball Size 5,Team Sports
+TEM-3003,Naive: last week,0.2169,-0.0305,23.2633,414,Soccer Ball Size 5,Team Sports
+TEM-3003,"Moving average, 28 days",0.1976,-0.0197,21.1854,414,Soccer Ball Size 5,Team Sports
+TEM-3003,"Clean baseline, 56 days",0.2189,-0.03,23.4778,414,Soccer Ball Size 5,Team Sports
+TEM-3003,Clean baseline x season,0.1385,-0.0063,14.8546,414,Soccer Ball Size 5,Team Sports
+TEM-3004,Naive: last day x 7,0.545,0.3207,30.3341,422,Youth Baseball Glove,Team Sports
+TEM-3004,Naive: last week,0.26,-0.0535,14.4692,422,Youth Baseball Glove,Team Sports
+TEM-3004,"Moving average, 28 days",0.2123,-0.0433,11.8134,422,Youth Baseball Glove,Team Sports
+TEM-3004,"Clean baseline, 56 days",0.2283,-0.0231,12.7042,422,Youth Baseball Glove,Team Sports
+TEM-3004,Clean baseline x season,0.1513,-0.0033,8.4198,422,Youth Baseball Glove,Team Sports
+TEM-3005,Naive: last day x 7,0.4919,0.2872,33.4792,432,Shin Guards,Team Sports
+TEM-3005,Naive: last week,0.2314,-0.0526,15.7523,432,Shin Guards,Team Sports
+TEM-3005,"Moving average, 28 days",0.2026,-0.0341,13.7911,432,Shin Guards,Team Sports
+TEM-3005,"Clean baseline, 56 days",0.2108,-0.0124,14.3463,432,Shin Guards,Team Sports
+TEM-3005,Clean baseline x season,0.1512,0.0017,10.2913,432,Shin Guards,Team Sports
+WIN-6001,Naive: last day x 7,0.6155,0.1724,27.7868,408,Ski Gloves,Winter
+WIN-6001,Naive: last week,0.3183,-0.1193,14.3725,408,Ski Gloves,Winter
+WIN-6001,"Moving average, 28 days",0.319,-0.0896,14.4026,408,Ski Gloves,Winter
+WIN-6001,"Clean baseline, 56 days",0.4732,0.0407,21.3656,408,Ski Gloves,Winter
+WIN-6001,Clean baseline x season,0.1589,-0.0184,7.1739,408,Ski Gloves,Winter
+WIN-6002,Naive: last day x 7,0.5933,0.0996,14.8897,399,Snow Goggles,Winter
+WIN-6002,Naive: last week,0.3572,-0.1109,8.9649,399,Snow Goggles,Winter
+WIN-6002,"Moving average, 28 days",0.3316,-0.0931,8.3214,399,Snow Goggles,Winter
+WIN-6002,"Clean baseline, 56 days",0.4812,0.052,12.0761,399,Snow Goggles,Winter
+WIN-6002,Clean baseline x season,0.2055,-0.0137,5.1584,399,Snow Goggles,Winter
+WIN-6003,Naive: last day x 7,0.5416,0.1563,37.5062,405,Thermal Base Layer,Winter
+WIN-6003,Naive: last week,0.2912,-0.1246,20.1679,405,Thermal Base Layer,Winter
+WIN-6003,"Moving average, 28 days",0.3034,-0.1009,21.0142,405,Thermal Base Layer,Winter
+WIN-6003,"Clean baseline, 56 days",0.4738,0.0446,32.8128,405,Thermal Base Layer,Winter
+WIN-6003,Clean baseline x season,0.141,-0.006,9.7679,405,Thermal Base Layer,Winter
+WIN-6004,Naive: last day x 7,0.5236,0.3381,43.9977,442,Knit Beanie,Winter
+WIN-6004,Naive: last week,0.2675,-0.0912,22.4819,442,Knit Beanie,Winter
+WIN-6004,"Moving average, 28 days",0.283,-0.0298,23.7783,442,Knit Beanie,Winter
+WIN-6004,"Clean baseline, 56 days",0.469,0.0752,39.4161,442,Knit Beanie,Winter
+WIN-6004,Clean baseline x season,0.1319,0.0061,11.0872,442,Knit Beanie,Winter

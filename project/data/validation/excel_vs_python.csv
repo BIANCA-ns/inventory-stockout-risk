@@ -1,0 +1,19 @@
+view,measure,rows,max_abs_difference,result
+Season-adjusted,Safety stock,300,0.0,PASS
+Season-adjusted,Reorder point,300,0.0,PASS
+Season-adjusted,Days of cover,300,5e-05,PASS
+Season-adjusted,Stockout probability,300,5e-05,PASS
+Season-adjusted,Expected units short,300,5e-05,PASS
+Season-adjusted,Revenue at risk ($),300,5e-05,PASS
+Season-adjusted,Order quantity,300,0.0,PASS
+Season-adjusted,Risk tier (mismatches),300,0.0,PASS
+Season-adjusted,Control SKU sheet: PASS,1,0.0,PASS
+Base rule,Safety stock,300,0.0,PASS
+Base rule,Reorder point,300,0.0,PASS
+Base rule,Days of cover,300,5e-05,PASS
+Base rule,Stockout probability,300,5e-05,PASS
+Base rule,Expected units short,300,5e-05,PASS
+Base rule,Revenue at risk ($),300,5e-05,PASS
+Base rule,Order quantity,300,0.0,PASS
+Base rule,Risk tier (mismatches),300,0.0,PASS
+Base rule,Control SKU sheet: PASS,1,0.0,PASS

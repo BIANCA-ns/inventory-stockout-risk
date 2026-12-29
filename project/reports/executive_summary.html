@@ -1,0 +1,26 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Executive summary: stockout risk</title><style>
+@font-face{font-family:Graduate;src:url(../src/fonts/graduate.woff2)}@font-face{font-family:Archivo;font-weight:400 800;src:url(../src/fonts/archivo.woff2)}
+@page{margin:0}body{font:9.4pt/1.34 Archivo,Arial,sans-serif;color:#17231b;margin:0;-webkit-print-color-adjust:exact}header{background:#1d6b3a;color:#fff;padding:.3in .55in .2in}main{padding:.12in .55in 0}
+h1{font:400 18pt/1.08 Graduate,serif;margin:4pt 0 7pt}h2{font:400 11.5pt Graduate,serif;margin:8pt 0 2pt;color:#12482a}p{margin:0 0 4pt}ul,ol{margin:0;padding-left:15pt}li{margin-bottom:2pt}img{width:100%;display:block}
+.s{color:#4d5c53;font-size:8.4pt}header .s{color:#d3e6d8}.k{display:grid;grid-template-columns:repeat(4,1fr);background:#15191a;color:#fff;border-radius:6pt;margin:6pt 0;padding:7pt 0}.k div{padding:0 11pt;border-left:1px solid #ffffff30}.k div:first-child{border:0}.k b{display:block;font:400 16pt/1.1 Graduate,serif}.k div:first-child b{color:#ffd63a}.k span{font-size:8.2pt;color:#cfd6d3;display:block;line-height:1.25}
+table{border-collapse:collapse;width:100%;font-size:8.8pt;margin-top:3pt}td,th{padding:2.6pt 6pt;border-bottom:1px solid #c9d8ce;text-align:right}td:first-child,th:first-child{text-align:left}tr.b td{font-weight:bold;background:#e3f1e7}</style></head><body>
+<header><div class="s">Summit &amp; Stride Sporting Goods (fictional company, synthetic data) | Stock at close of October 31, 2026</div>
+<h1>85 of 300 items stop short of their next delivery</h1><img src="../images/field.png" alt="Field: share of the wait covered by stock"><div class="s" style="margin-top:5pt">One mark is one product in one store. 100 yards is that item's own wait. Yellow X: runs out first. White O: lasts until delivery.</div></header><main>
+<p>Buyers flagged running shoes selling out in October. The problem is wider: the road running shoe ran out in 3 stores, and 104 of 300 items (one product in one store) had at least one empty-shelf day that month. The current min/max levels do not follow demand, and the holidays are next.</p>
+<div class="k"><div><b>20 + 65</b><span>items out now, plus items with a 50% or higher chance of running out</span></div><div><b>$354K</b><span>expected revenue lost before the next delivery; 20 items hold half of it</span></div><div><b>$1.06M</b><span>suggested orders at cost, for 99 items at or below the reorder point</span></div><div><b>3,252</b><span>units on 12 overdue purchase orders, not counted as supply</span></div></div>
+<h2>Findings</h2>
+<ul><li><b>Winter gear is the largest exposure.</b> It holds $149K of the $354K. A plain 56-day average understates it, because it looks back while winter demand is climbing.</li>
+<li><b>The textbook formula is not enough on its own.</b> Replayed over 12 months, it had about the same stockouts as the old rule, with 13% less stock.</li>
+<li><b>Adding season and promos changes the result.</b> Stockout days fell from 3.2% to 1.4%, with 8% less stock than the old rule.</li></ul>
+<table><tr><th>12-month replay, 95% service target</th><th>Stockout days, year</th><th>Nov 15 to Dec 31</th><th>Units filled</th><th>Lost sales</th><th>Average stock, cost</th></tr>
+<tr><td>Old static min/max (proxy)</td><td>3.2%</td><td>8.4%</td><td>97.1%</td><td>$3.47M</td><td>$1.82M</td></tr><tr><td>Reorder point</td><td>3.3%</td><td>7.6%</td><td>97.0%</td><td>$3.43M</td><td>$1.58M</td></tr><tr class="b"><td>Reorder point + season</td><td>1.4%</td><td>1.9%</td><td>98.9%</td><td>$1.31M</td><td>$1.68M</td></tr></table>
+<h2>Recommendation</h2>
+<ol><li><b>This week:</b> call vendors on the 12 overdue orders, then work the top 20 of the priority list. For 12 high-risk items, a store in the same region has spare units to transfer.</li>
+<li><b>Before mid-November:</b> replace the static levels with the season-adjusted reorder point at a 95% service target. In total, reorder points for Black Friday week need to be about 77% above the plain formula.</li>
+<li><b>Every week:</b> refresh the list, and track stockout days, stock at cost and buyer overrides.</li></ol>
+<h2>Limits</h2>
+<ul><li>The data is synthetic, and its seasons repeat from year to year. Expect a smaller gain in a real chain.</li><li>The risk score ranks well but runs high: items scored High averaged 81% predicted, and 70% ran out.</li><li>Case packs, order minimums, budgets and product substitution are not modeled. The $1.06M is a starting point for buyers, not a purchase order.</li></ul>
+<h2>Next step</h2>
+<p>Confirm five points with purchasing: real dates for overdue orders, vendor minimums, the holiday promo calendar, the budget ceiling, and which items deserve 98% instead of 95%. Then pilot the list in two or three stores for four weeks beside the current process.</p>
+<p class="s">Checks: matches the briefing's reference SKU (40/day, reorder point 360, 6.5 days of cover); all 300 rows agree between Excel formulas and Python; every planted data defect was found.</p>
+</main></body></html>

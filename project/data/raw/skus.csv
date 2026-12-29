@@ -1,0 +1,31 @@
+sku,product_name,category,vendor_id,unit_price_usd,unit_cost_usd
+FTW-1001,Road Running Shoe,Footwear,V01,119.99,66
+FTW-1002,Trail Running Shoe,Footwear,V01,134.99,75
+FTW-1003,Basketball Shoe,Footwear,V02,129.99,72
+FTW-1004,Training Shoe,Footwear,V01,94.99,52
+FTW-1005,Soccer Cleat,Footwear,V02,79.99,42
+FTW-1006,Kids Running Shoe,Footwear,V01,59.99,32
+APP-2001,Performance Tee,Apparel,V04,29.99,11
+APP-2002,Training Shorts,Apparel,V04,34.99,13
+APP-2003,Fleece Hoodie,Apparel,V03,64.99,27
+APP-2004,Compression Tights,Apparel,V04,49.99,19
+APP-2005,Athletic Socks 6-Pack,Apparel,V04,19.99,7
+TEM-3001,Composite Basketball,Team Sports,V06,39.99,18
+TEM-3002,"Football, Official Size",Team Sports,V06,34.99,15
+TEM-3003,Soccer Ball Size 5,Team Sports,V06,27.99,12
+TEM-3004,Youth Baseball Glove,Team Sports,V05,49.99,24
+TEM-3005,Shin Guards,Team Sports,V06,17.99,6
+FIT-4001,Yoga Mat,Fitness,V06,29.99,11
+FIT-4002,Adjustable Dumbbell Pair,Fitness,V05,299.99,178
+FIT-4003,Resistance Band Set,Fitness,V06,24.99,8
+FIT-4004,Kettlebell 35 lb,Fitness,V05,59.99,31
+FIT-4005,Foam Roller,Fitness,V06,22.99,9
+OUT-5001,2-Person Tent,Outdoor,V03,179.99,98
+OUT-5002,Sleeping Bag 20F,Outdoor,V03,99.99,52
+OUT-5003,Insulated Bottle 32 oz,Outdoor,V04,34.99,13
+OUT-5004,Day Pack 25 L,Outdoor,V02,69.99,34
+OUT-5005,Trekking Poles,Outdoor,V05,74.99,37
+WIN-6001,Ski Gloves,Winter,V03,54.99,23
+WIN-6002,Snow Goggles,Winter,V03,89.99,41
+WIN-6003,Thermal Base Layer,Winter,V03,44.99,18
+WIN-6004,Knit Beanie,Winter,V04,21.99,7

@@ -1,0 +1,11 @@
+promo_week,model,WAPE,bias,MAE_units,n
+False,Naive: last day x 7,0.4768,0.2934,50.1469,11186
+False,Naive: last week,0.2038,-0.028,21.4364,11186
+False,"Moving average, 28 days",0.1791,0.0006,18.831,11186
+False,"Clean baseline, 56 days",0.2016,0.0191,21.2,11186
+False,Clean baseline x season,0.1324,-0.0126,13.9241,11186
+True,Naive: last day x 7,0.544,0.3308,90.0386,1659
+True,Naive: last week,0.2447,-0.1338,40.5081,1659
+True,"Moving average, 28 days",0.2297,-0.1859,38.0196,1659
+True,"Clean baseline, 56 days",0.245,-0.2207,40.5586,1659
+True,Clean baseline x season,0.1246,-0.0171,20.6246,1659

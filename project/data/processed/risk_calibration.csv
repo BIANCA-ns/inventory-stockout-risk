@@ -1,0 +1,9 @@
+risk_tier,predicted,observed,n,view,brier
+Elevated,0.3416,0.1763,1486,Base rule,0.0711
+High,0.8018,0.663,2739,Base rule,0.0711
+Low,0.0036,0.0089,8281,Base rule,0.0711
+Watch,0.1125,0.0617,1362,Base rule,0.0711
+Elevated,0.3413,0.1127,1420,Season-adjusted,0.0583
+High,0.8112,0.6956,2937,Season-adjusted,0.0583
+Low,0.0038,0.0005,8210,Season-adjusted,0.0583
+Watch,0.1125,0.0223,1301,Season-adjusted,0.0583

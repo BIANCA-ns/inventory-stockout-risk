@@ -1,0 +1,13 @@
+{
+  "seed": 20261031,
+  "sales_exact_duplicates": 150,
+  "sales_duplicates_with_dirty_sku": 60,
+  "sales_negative_units": 40,
+  "sales_null_units": 80,
+  "sales_missed_stockout_flag": 200,
+  "inventory_null_on_hand": 120,
+  "inventory_negative_on_hand": 50,
+  "inventory_missing_rows": 60,
+  "po_duplicates": 12,
+  "po_received_before_ordered": 8
+}

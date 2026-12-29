@@ -1,0 +1,37 @@
+rule,service_level,period,stockout_day_rate,fill_rate,lost_sales_usd,avg_inventory_cost_usd
+"Static min/max (old rule, proxy)",,All year,0.03199,0.97121,3470196.682,1821135.86521
+"Static min/max (old rule, proxy)",,Holiday (Nov 15 - Dec 31),0.08435,0.91987,1457718.442,1507315.71489
+"Static min/max (old rule, proxy)",,Promo days,0.07097,0.95263,580057.242,809770.91
+"Static min/max (old rule, proxy)",,Regular days,0.02228,0.98389,1614767.912,1783594.46667
+Reorder point,0.8,All year,0.05407,0.95207,5512781.268,1339492.07945
+Reorder point,0.8,Holiday (Nov 15 - Dec 31),0.11739,0.89676,2037334.412,1029008.91064
+Reorder point,0.8,Promo days,0.13864,0.89383,1212561.18,547189.39
+Reorder point,0.8,Regular days,0.04021,0.96989,2621513.744,1326196.11447
+Reorder point,0.9,All year,0.04103,0.96293,4229462.948,1470073.26411
+Reorder point,0.9,Holiday (Nov 15 - Dec 31),0.0926,0.91874,1613965.554,1131149.54468
+Reorder point,0.9,Promo days,0.11176,0.91633,917814.698,617565.44
+Reorder point,0.9,Regular days,0.02956,0.97727,1970251.346,1453426.48428
+Reorder point,0.95,All year,0.03338,0.96958,3426128.444,1584083.27288
+Reorder point,0.95,Holiday (Nov 15 - Dec 31),0.07614,0.93291,1323653.01,1226647.08936
+Reorder point,0.95,Promo days,0.08925,0.93198,736996.884,672447.145
+Reorder point,0.95,Regular days,0.02406,0.98126,1593663.378,1564400.6761
+Reorder point,0.98,All year,0.02603,0.97611,2672742.664,1714349.70082
+Reorder point,0.98,Holiday (Nov 15 - Dec 31),0.06247,0.94456,1109648.424,1333830.66809
+Reorder point,0.98,Promo days,0.07226,0.9449,592497.238,741422.565
+Reorder point,0.98,Regular days,0.01817,0.98597,1165123.146,1690689.88428
+Reorder point + season,0.8,All year,0.0273,0.97917,2525738.702,1420149.74685
+Reorder point + season,0.8,Holiday (Nov 15 - Dec 31),0.0345,0.97299,557032.43,1623303.07234
+Reorder point + season,0.8,Promo days,0.04337,0.96925,387664.288,928914.15
+Reorder point + season,0.8,Regular days,0.02561,0.98134,1698221.898,1292589.73962
+Reorder point + season,0.9,All year,0.01874,0.98505,1771181.36,1562280.31233
+Reorder point + season,0.9,Holiday (Nov 15 - Dec 31),0.02532,0.9802,386778.828,1769465.20426
+Reorder point + season,0.9,Promo days,0.03315,0.97751,269201.72,1022410.155
+Reorder point + season,0.9,Regular days,0.01715,0.98687,1192414.702,1424671.91635
+Reorder point + season,0.95,All year,0.01356,0.9889,1307426.896,1682875.36658
+Reorder point + season,0.95,Holiday (Nov 15 - Dec 31),0.01878,0.98483,291919.022,1899402.59149
+Reorder point + season,0.95,Promo days,0.02441,0.98332,196622.44,1104227.8
+Reorder point + season,0.95,Regular days,0.01231,0.99035,876348.554,1535663.60566
+Reorder point + season,0.98,All year,0.00965,0.9917,971795.632,1820781.98082
+Reorder point + season,0.98,Holiday (Nov 15 - Dec 31),0.01353,0.98897,218398.912,2047066.71489
+Reorder point + season,0.98,Promo days,0.01943,0.98685,159907.81,1197495.275
+Reorder point + season,0.98,Regular days,0.0086,0.99288,631377.61,1662428.29245

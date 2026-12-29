@@ -1,0 +1,11 @@
+store_id,city,region
+S01,"Boston, MA",Northeast
+S02,"Philadelphia, PA",Northeast
+S03,"Chicago, IL",Midwest
+S04,"Columbus, OH",Midwest
+S05,"Minneapolis, MN",Midwest
+S06,"Atlanta, GA",South
+S07,"Dallas, TX",South
+S08,"Tampa, FL",South
+S09,"Denver, CO",West
+S10,"Seattle, WA",West

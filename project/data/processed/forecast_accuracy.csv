@@ -1,0 +1,6 @@
+model,WAPE,bias,MAE_units,n
+Naive: last day x 7,0.4895,0.3005,55.2991,12845
+Naive: last week,0.2116,-0.048,23.8996,12845
+"Moving average, 28 days",0.1886,-0.0347,21.3093,12845
+"Clean baseline, 56 days",0.2098,-0.0263,23.7002,12845
+Clean baseline x season,0.1309,-0.0135,14.7895,12845
